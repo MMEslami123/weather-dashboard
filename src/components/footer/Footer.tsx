@@ -1,7 +1,6 @@
 import Box from "@mui/material/Box";
 import MailOutlinedIcon from '@mui/icons-material/MailOutlined';
 import CalendarMonthOutlinedIcon from '@mui/icons-material/CalendarMonthOutlined';
-import companyLogo from "../../assets/images/company logo.svg";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { useTranslation } from "react-i18next";
@@ -35,30 +34,7 @@ function Footer() {
                     gap: "40px"
 
                 }}
-            >
-                {/* Nadin logo & copyRight text*/}
-                <Stack
-                    direction="row"
-                    sx={{
-                        alignItems: "center",
-                        gap: "12px"
-                    }}
-                >
-                    <Box
-                        component="img"
-                        loading="lazy"
-                        src={companyLogo}
-                        alt="Nadin Sadr Aria Logo"
-                    />
-                    <Typography
-                        variant="body2"
-                        sx={{
-                            color: "text.primary",
-                        }}
-                    >
-                        {t("footer.copyright")}
-                    </Typography>
-                </Stack>
+            >                
 
                 {/* email & date*/}
                 <Stack
@@ -77,7 +53,7 @@ function Footer() {
                     >
                         <MailOutlinedIcon />
                         <Typography variant="body2">
-                            {t("footer.contactUs")} : info@nadin.ir
+                            {t("footer.contactUs")} : info@example.ir
                         </Typography>
                     </Stack>
 
